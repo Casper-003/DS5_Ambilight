@@ -1,10 +1,10 @@
 # DS5 Ambilight
 
+让你的 DualSense 控制器灯带实时显示 PC 屏幕主题色。
+
 A lightweight Windows background app that reads the dominant color from your screen and maps it to the DualSense (PS5) controller lightbar in real time.
 
 Built with C# and WinUI 3.
-
-![screenshot](docs/screenshot.png)
 
 ## Features
 
