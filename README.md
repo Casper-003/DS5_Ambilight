@@ -1,0 +1,2 @@
+# DS5_Ambilight
+让你的DualSense控制器上的灯带实时显示PC上的主题色
